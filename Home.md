@@ -1,4 +1,4 @@
-[[https://github.com/gottsch/gottsch-minecraft-Treasure/wiki/images/protectit-logo-400x400.png]]
+[[https://github.com/gottsch/gottsch-minecraft-ProtectIt/wiki/images/protectit-logo-400x400-b.png]]
 
 > This wiki is currenlty under construction. It will probably be perpetually under construction :)
 
